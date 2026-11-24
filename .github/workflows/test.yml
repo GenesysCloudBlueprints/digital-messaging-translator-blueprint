@@ -18,7 +18,7 @@ jobs:
           ./gc_linter ${{ github.workspace }} -c ./blueprint.rule.json -t ./results-template.md.tmpl > result.md
           ./gc_linter ${{ github.workspace }} -c ./blueprint.rule.json > linter-result.json
       - name: Upload Log
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: linter-result
           path: ./result.md
