@@ -12,4 +12,3 @@ node_modules/*
 sdk_debug.log
 
 node_modules/*
-package-lock.json
